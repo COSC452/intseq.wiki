@@ -16,7 +16,7 @@
   - Slack set up
   - Git
   - How to do selection for the next generation
-- Tasks for next meeting:
+- **Tasks for next meeting:**
   - Everyone find 2 interesting (potentially solvable) integer sequences and 2 test sequences
   - Research methods that have been used to find functions for integer sequences
   - Try to get caught up with Git and Markdown
