@@ -11,7 +11,12 @@
 - Conrad
     - A037270
       - a(n) = n^2 \* n^2 + 1)/2 (could be a good test function)
-
+- Scott
+    - A010186
+      - Continued fraction for sqrt(125)
+      - a(n) = (1/25)*(-68*(n mod 5) - 3*((n+1) mod 5) + 17*((n+2) mod 5) + 37*((n+3) mod 5) + 102*((n+4) mod 5)) -            11*(C(2*n,n) mod 2)
+    - A002450
+      - a(n) = (4^n - 1)/3
 
 # Sequences Without Formulas
 - Alex
