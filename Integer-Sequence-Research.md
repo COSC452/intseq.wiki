@@ -39,3 +39,10 @@
       -  Number of graphs with n edges. 
     - A001097
       - Twin primes. 
+- Lee
+    -A000225
+    - a(n)=2^n-1
+    -A001348
+    - a(n)=2^p-1, where p is prime
+    -A000045
+    - F(n)=F(n-1)+F(n-2)
