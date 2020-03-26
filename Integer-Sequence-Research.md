@@ -46,3 +46,6 @@
       -  Number of graphs with n edges. 
     - A001097
       - Twin primes. 
+- Lee
+   -A001013
+   -products of factorial numbers
