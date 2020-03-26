@@ -18,11 +18,11 @@
     - A002450
       - a(n) = (4^n - 1)/3
 - Lee
-    -A000225
+    - A000225
       - a(n)=2^n-1
-    -A001348
+    - A001348
       - a(n)=2^p-1, where p is prime
-    -A000045
+    - A000045
       - F(n)=F(n-1)+F(n-2)
 
 # Sequences Without Formulas
@@ -48,6 +48,6 @@
       - Twin primes.
     - A002975
       - Primitive weird numbers: weird numbers with no proper weird divisors. 
--Lee
+- Lee
    - A001013
      - Product of factorial numbers
