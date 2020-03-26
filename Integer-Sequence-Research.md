@@ -45,7 +45,6 @@
     - A000664
       -  Number of graphs with n edges. 
     - A001097
-      - Twin primes. 
-- Lee
-   -A001013
-   -products of factorial numbers
+      - Twin primes.
+    - A002975
+      - Primitive weird numbers: weird numbers with no proper weird divisors. 
