@@ -48,3 +48,6 @@
       - Twin primes.
     - A002975
       - Primitive weird numbers: weird numbers with no proper weird divisors. 
+-Lee
+   - A001013
+   - Product of factorial numbers
