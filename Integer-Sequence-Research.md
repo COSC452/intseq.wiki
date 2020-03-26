@@ -17,6 +17,13 @@
       - a(n) = (1/25)*(-68*(n mod 5) - 3*((n+1) mod 5) + 17*((n+2) mod 5) + 37*((n+3) mod 5) + 102*((n+4) mod 5)) -            11*(C(2*n,n) mod 2)
     - A002450
       - a(n) = (4^n - 1)/3
+-Lee
+    -A000225
+    - a(n)=2^n-1
+    -A001348
+    - a(n)=2^p-1, where p is prime
+    -A000045
+    - F(n)=F(n-1)+F(n-2)
 
 # Sequences Without Formulas
 - Alex
@@ -34,3 +41,6 @@
       - Numbers that are the sum of three positive cubes in exactly one way (3, 10, 17, ...)
     - A007843
       -Least positive integer k for which 2^n divides k!
+-Lee
+   -A001013
+   -Products of factorial numbers 
