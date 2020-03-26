@@ -8,7 +8,7 @@
       - Decimal equivalent of Gray code for n.
     - A000292
       - Tetrahedral (or triangular pyramidal) numbers: a(n) = C(n+2,3) = n*(n+1)*(n+2)/6.
--Conrad
+- Conrad
     - A037270
       - a(n) = n^2 \* n^2 + 1)/2 (could be a good test function)
 
